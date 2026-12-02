@@ -1,6 +1,7 @@
 # Lumeo · 摄影商单全链路工作流平台
 
 > 面向个人摄影师与工作室的商单系统：线索 → 报价 → 合同 → 预约 → 拍摄 → 采集 → 选片 → 修图 → 审片 → 交付 → 收款 → 归档，一个平台跑完整个拍摄生意。
+<img width="2560" height="1351" alt="mmexport1794973695540" src="https://github.com/user-attachments/assets/344ef7c6-a6db-4577-ae9b-d653cbf3ba11" />
 
 [![CI](https://github.com/Troy-JB/Photography-Workflow/actions/workflows/ci.yml/badge.svg)](https://github.com/Troy-JB/Photography-Workflow/actions/workflows/ci.yml)
 [![Agent Windows](https://github.com/Troy-JB/Photography-Workflow/actions/workflows/agent-windows.yml/badge.svg)](https://github.com/Troy-JB/Photography-Workflow/actions/workflows/agent-windows.yml)
